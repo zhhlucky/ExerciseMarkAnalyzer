@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">练习批改统计</string>
+    <string name="local_only">全部本地处理 · 不上传</string>
+    <string name="empty_title">先拍一张，或导入全班练习</string>
+    <string name="empty_body">竖版拍全整张纸，四角尽量入镜；轻微歪斜会自动校正。最多 150 张。</string>
+</resources>

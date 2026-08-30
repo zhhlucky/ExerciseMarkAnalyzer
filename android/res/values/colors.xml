@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand">#2457E6</color>
+    <color name="brand_dark">#173B9D</color>
+    <color name="brand_soft">#EAF0FF</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="canvas">#F4F6FA</color>
+    <color name="text_primary">#172033</color>
+    <color name="text_secondary">#687086</color>
+    <color name="correct">#16875A</color>
+    <color name="correct_soft">#E5F6EF</color>
+    <color name="wrong">#D83B45</color>
+    <color name="wrong_soft">#FDEBED</color>
+    <color name="warning">#B76B00</color>
+    <color name="divider">#E2E6EF</color>
+</resources>

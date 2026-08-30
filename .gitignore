@@ -1,0 +1,45 @@
+# Build outputs / 构建产物
+dist/
+obj/
+test-output/
+android/dist/
+android/.build/
+android/build/
+android/out/
+android/.gradle/
+
+# Signing keys and local secrets / 签名密钥与本地机密
+android/signing/
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+.env
+.env.*
+!.env.example
+
+# Compiled binaries / 编译文件
+*.exe
+*.dll
+*.pdb
+*.apk
+*.class
+*.jar
+
+# Generated reports and local data / 自动生成的报告与本地数据
+*.xlsx
+*.xls
+*.tmp
+*.log
+
+# IDE and operating-system files / 编辑器与系统文件
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+Thumbs.db
+Desktop.ini
+.DS_Store
