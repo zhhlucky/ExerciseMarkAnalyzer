@@ -17,6 +17,14 @@ A lightweight, offline worksheet-mark analysis tool for teachers on Windows and 
 - Android 8.0 及以上手机版：原生 Java + Android 系统 API；
 - Windows 安装版、绿色版和 Android APK 均在 [Releases](https://github.com/zhhlucky/ExerciseMarkAnalyzer/releases) 下载。
 
+### 直接下载
+
+| 版本 | 文件 | 适用情况 |
+|---|---|---|
+| Windows 安装版 | [ExerciseMarkAnalyzer-Windows-Setup.exe](https://github.com/zhhlucky/ExerciseMarkAnalyzer/releases/latest/download/ExerciseMarkAnalyzer-Windows-Setup.exe) | 推荐普通教师电脑使用，可一键安装和卸载 |
+| Windows 绿色版 | [ExerciseMarkAnalyzer-Windows-Portable.exe](https://github.com/zhhlucky/ExerciseMarkAnalyzer/releases/latest/download/ExerciseMarkAnalyzer-Windows-Portable.exe) | 无需安装，直接运行 |
+| Android APK | [ExerciseMarkAnalyzer-Android.apk](https://github.com/zhhlucky/ExerciseMarkAnalyzer/releases/latest/download/ExerciseMarkAnalyzer-Android.apk) | Android 8.0 及以上手机 |
+
 ### 核心功能
 
 - 单批最多 150 个学生页，支持 JPG、JPEG、PNG 和 PDF；Windows 版另支持 BMP、TIFF。
@@ -124,6 +132,14 @@ This repository contains:
 - A Windows 10/11 desktop app built with WPF and .NET Framework 4.8;
 - A native Android app for Android 8.0+ built with Java and Android system APIs;
 - Windows installer, portable EXE, and Android APK downloads in [GitHub Releases](https://github.com/zhhlucky/ExerciseMarkAnalyzer/releases).
+
+### Direct downloads
+
+| Edition | File | Use case |
+|---|---|---|
+| Windows installer | [ExerciseMarkAnalyzer-Windows-Setup.exe](https://github.com/zhhlucky/ExerciseMarkAnalyzer/releases/latest/download/ExerciseMarkAnalyzer-Windows-Setup.exe) | Recommended for normal installation and uninstall support |
+| Windows portable | [ExerciseMarkAnalyzer-Windows-Portable.exe](https://github.com/zhhlucky/ExerciseMarkAnalyzer/releases/latest/download/ExerciseMarkAnalyzer-Windows-Portable.exe) | Run directly without installation |
+| Android APK | [ExerciseMarkAnalyzer-Android.apk](https://github.com/zhhlucky/ExerciseMarkAnalyzer/releases/latest/download/ExerciseMarkAnalyzer-Android.apk) | Android 8.0 and newer |
 
 ### Features
 
